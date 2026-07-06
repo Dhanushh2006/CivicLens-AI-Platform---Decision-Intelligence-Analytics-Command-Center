@@ -87,20 +87,3 @@ graph TD
 
 ---
 
-## 🔮 Future Roadmap
-
-*   **Phase 1: Database Hydration:** Connect to Supabase or Firebase for real-time multiplayer coordination between admin and field agents.
-*   **Phase 2: IoT Sensor Feeds:** Ingest live traffic flow camera telemetry and smart utility water flow meters to run automated leak alerts.
-*   **Phase 3: SMS Dispatch:** Connect Twilio API to automatically text contractors when an AI work-order is approved.
-
----
-
-## 👥 Contributors
-*   **Senior PM / Startup Founder:** Yaj
-*   **Judge Representation:** Google Developer Challenge
-*   **AI Prompt Engineer / Developer:** Antigravity (Powered by Google DeepMind)
-
----
-
-## 📄 License
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
