@@ -1,0 +1,17 @@
+{
+  "name": "civiclens-ai",
+  "version": "1.0.0",
+  "description": "Decision Intelligence & Civic Analytics Command Center",
+  "main": "index.html",
+  "scripts": {
+    "start": "python server.py"
+  },
+  "keywords": [
+    "decision-intelligence",
+    "civic-tech",
+    "gemini-api",
+    "gis-mapping"
+  ],
+  "author": "Antigravity",
+  "license": "MIT"
+}
